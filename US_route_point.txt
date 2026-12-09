@@ -113,6 +113,8 @@ DOMAIN-SUFFIX,uscardforum.com
 DOMAIN-SUFFIX,doordash.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,yahoo.com
+DOMAIN-SUFFIX,yahooapis.com
+DOMAIN-SUFFIX,yimg.com
 DOMAIN-SUFFIX,ipxo.com
 DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,doordash.com
@@ -120,7 +122,6 @@ DOMAIN-SUFFIX,postmates.com
 DOMAIN-SUFFIX,grubhub.com
 DOMAIN-SUFFIX,chowbus.com
 DOMAIN-SUFFIX,fiveguys.com
-DOMAIN-SUFFIX,yahoo.com
 DOMAIN-SUFFIX,pandaexpress.com
 DOMAIN-SUFFIX,Grubhub.com
 DOMAIN-SUFFIX,bankofamerica.com
