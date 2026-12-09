@@ -274,3 +274,4 @@ DOMAIN-SUFFIX,bankrate.com
 DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,linear.app
 DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,zendesk.com
