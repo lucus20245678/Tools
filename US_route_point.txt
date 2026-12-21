@@ -276,3 +276,6 @@ DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,linear.app
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,zendesk.com
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp.org
