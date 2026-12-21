@@ -279,3 +279,4 @@ DOMAIN-SUFFIX,zendesk.com
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,whatsapp.org
+DOMAIN-SUFFIX,chineseinla.com
