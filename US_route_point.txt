@@ -281,3 +281,4 @@ DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,whatsapp.org
 DOMAIN-SUFFIX,chineseinla.com
 DOMAIN-SUFFIX,adobesign.com
+DOMAIN-SUFFIX,edgecentres.com
