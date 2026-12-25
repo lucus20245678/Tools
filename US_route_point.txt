@@ -282,3 +282,8 @@ DOMAIN-SUFFIX,whatsapp.org
 DOMAIN-SUFFIX,chineseinla.com
 DOMAIN-SUFFIX,adobesign.com
 DOMAIN-SUFFIX,edgecentres.com
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
